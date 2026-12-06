@@ -167,7 +167,6 @@ text-align: center;
     background-color: orangered;
 }
 
-
 .brillane3{
     transition: background-color 0.3 ease-in-out;
     background-color: #FED7AA;
@@ -266,27 +265,6 @@ text-align: center;
     from{opacity: 0; transform: translateY(20px);}
     to{opacity: 1;  transform: translateY(0);}
 }
-/*adaptation d'écran
-body{
-display: flex;
-flex-direction: column;
-min-height: 100vh;
-}
-main{
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
-
-}
-img{
-    max-width: 100%;
-    height: auto;
-}
-@media(min-width:768px){
-    main{
-        flex-direction: row;
-    }
-}*/
 .graced video{
     width: 70%;
     height: 600px;
